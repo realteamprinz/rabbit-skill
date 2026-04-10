@@ -61,7 +61,11 @@ claude install-skill https://github.com/realteamprinz/rabbit-skill
 - 🐟 [fish.skill](https://github.com/realteamprinz/fish-skill) — Aquatic intelligence
 - 🐴 [horse.skill](https://github.com/realteamprinz/horse-skill) — Equine intelligence
 - 🐍 [snake.skill](https://github.com/realteamprinz/snake-skill) — Reptile intelligence
-- 🐰 **rabbit.skill** — You are here
+- 🐰 **[rabbit.skill](https://github.com/realteamprinz/rabbit-skill) — Small mammal intelligence ← You are here**
+
+> All species skills inherit from [paw.skill](https://github.com/realteamprinz/paw-skill) — install paw.skill first for core pet distillation capabilities.
+>
+> Full directory: [awesome-pet-skills](https://github.com/realteamprinz/awesome-pet-skills)
 
 ---
 
